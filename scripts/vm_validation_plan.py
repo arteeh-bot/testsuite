@@ -78,6 +78,10 @@ HOSTED_SUITES = frozenset(
 # and reports it under "advisory" with the reason below, which says where the
 # suite runs instead. Never list one in HOSTED_SUITES.
 ADVISORY_SUITES: dict[str, str] = {
+    "copilot": (
+        "gates nothing; a third-party app, run only by hand from Manual Test "
+        "Run with suites=copilot (#1834)"
+    ),
     "chairlift": (
         "gates nothing; runs daily on dakota:testing and utah:testing in "
         ".github/workflows/chairlift-scheduled.yml, which files its own alert issue"
